@@ -49,4 +49,4 @@ The website contains AWS and DevOps learning topics and is deployed on a remote 
 ## 1. Connect to EC2 Instance
 
 ```bash
-ssh -i key1 ubuntu@16.171.144.122
+ssh -i key1 ubuntu@instance_ip
